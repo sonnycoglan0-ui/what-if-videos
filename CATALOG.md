@@ -1,42 +1,39 @@
 # What If — video catalog
 
-Generated 2026-12-29 from `videos/` and `downloads/What-If-videos-v1-v75.zip`.
+Generated 2026-12-29 from `videos/`.
 
-**75 videos made (v1–v75).** All 75 are inside the zip. 60 of them (v16–v75) are also unpacked as MP4s in `videos/`.
+**75 videos (v1–v75), all unpacked as MP4s in `videos/`.** The full set is also archived in `downloads/What-If-videos-v1-v75.zip`.
 
-Format is uniform across all 60 unpacked: **1080×1920 vertical, 30 fps, H.264 + AAC stereo**. Combined runtime **54 min 35 s** (avg 55 s each).
+Format is uniform across all 75: **1080×1920 vertical, 30 fps, H.264 + AAC stereo**. Combined runtime **72 min 13 s** (avg 58 s each).
 
-Note: the `NN-` numbering in `videos/` does **not** follow version order — `01-jupiter.mp4` is v22.
+Length trends down over the series: the first 15 average 71 s, the last 15 average 49 s.
 
-## v1–v15 — in the zip only
+Note: the `NN-` prefix in `videos/` does **not** follow version order. v16–v75 occupy `01`–`60` in a non-sequential order (`01-jupiter.mp4` is v22); v1–v15 were unpacked later and occupy `61`–`75` in version order.
 
-These 15 were never unpacked into `videos/`.
+`(small)` in the v8 and v9 titles is part of the original filename; both are full 1080×1920 like the rest.
 
-| # | Title |
-|---|---|
-| v1 | What If Humans Could Hibernate |
-| v2 | What If You Fell Through the Earth |
-| v3 | What If Earth Had Rings |
-| v4 | What If All the Ice Melted |
-| v5 | What If Gravity Switched Off for 5 Seconds |
-| v6 | What If You Could Breathe Underwater |
-| v7 | What If the Dinosaurs Never Died Out |
-| v8 | What If Humans Could Fly (small) |
-| v9 | What If You Lived on the Moon (small) |
-| v10 | What If You Shrank to the Size of an Ant |
-| v11 | What If You Could Stop Time |
-| v12 | What If Earth Had No Moon |
-| v13 | What If It Never Stopped Raining |
-| v14 | What If the Oceans Dried Up |
-| v15 | What If You Could Teleport |
-
-## v16–v75 — unpacked in `videos/`
+## All videos by version
 
 | # | Title | File | Length |
 |---|---|---|---|
+| v1 | What If Humans Could Hibernate | `61-humans-could-hibernate.mp4` | 1:11 |
+| v2 | What If You Fell Through the Earth | `62-you-fell-through-the-earth.mp4` | 1:09 |
+| v3 | What If Earth Had Rings | `63-earth-had-rings.mp4` | 1:03 |
+| v4 | What If All the Ice Melted | `64-all-the-ice-melted.mp4` | 1:01 |
+| v5 | What If Gravity Switched Off for 5 Seconds | `65-gravity-switched-off-for-5-seconds.mp4` | 1:07 |
+| v6 | What If You Could Breathe Underwater | `66-you-could-breathe-underwater.mp4` | 1:15 |
+| v7 | What If the Dinosaurs Never Died Out | `67-the-dinosaurs-never-died-out.mp4` | 1:12 |
+| v8 | What If Humans Could Fly (small) | `68-humans-could-fly-small.mp4` | 1:15 |
+| v9 | What If You Lived on the Moon (small) | `69-you-lived-on-the-moon-small.mp4` | 1:20 |
+| v10 | What If You Shrank to the Size of an Ant | `70-you-shrank-to-the-size-of-an-ant.mp4` | 1:13 |
+| v11 | What If You Could Stop Time | `71-you-could-stop-time.mp4` | 1:13 |
+| v12 | What If Earth Had No Moon | `72-earth-had-no-moon.mp4` | 1:06 |
+| v13 | What If It Never Stopped Raining | `73-it-never-stopped-raining.mp4` | 1:08 |
+| v14 | What If the Oceans Dried Up | `74-the-oceans-dried-up.mp4` | 1:07 |
+| v15 | What If You Could Teleport | `75-you-could-teleport.mp4` | 1:10 |
 | v16 | What If You Were Invisible | `02-you-were-invisible.mp4` | 1:10 |
 | v17 | What If the Internet Went Down | `08-the-internet-went-down.mp4` | 1:11 |
-| v18 | What If You Could Talk to Animals | `10-you-could-talk-to-animals.mp4` | 1:07 |
+| v18 | What If You Could Talk to Animals | `10-you-could-talk-to-animals.mp4` | 1:06 |
 | v19 | What If Earth Was Twice as Big | `03-earth-was-twice-as-big.mp4` | 1:04 |
 | v20 | What If You Lived on Venus | `07-you-lived-on-venus.mp4` | 1:08 |
 | v21 | What If We Built a Lift to Space | `05-we-built-a-lift-to-space.mp4` | 1:10 |
@@ -85,7 +82,7 @@ These 15 were never unpacked into `videos/`.
 | v64 | What If You Lived at the North Pole | `49-you-lived-at-the-north-pole.mp4` | 0:45 |
 | v65 | What If the Moon Was Closer | `50-the-moon-was-closer.mp4` | 0:47 |
 | v66 | What If Plants Could Walk | `51-plants-could-walk.mp4` | 0:49 |
-| v67 | What If It Snowed Every Day | `52-it-snowed-every-day.mp4` | 0:49 |
+| v67 | What If It Snowed Every Day | `52-it-snowed-every-day.mp4` | 0:48 |
 | v68 | What If You Had Superhuman Strength | `53-you-had-superhuman-strength.mp4` | 0:46 |
 | v69 | What If You Lived on a Comet | `54-you-lived-on-a-comet.mp4` | 0:49 |
 | v70 | What If Earth Had Two Moons | `55-earth-had-two-moons.mp4` | 0:48 |
