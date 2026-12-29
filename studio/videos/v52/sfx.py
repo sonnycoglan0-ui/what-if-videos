@@ -1,0 +1,7 @@
+for k in range(4): put(starts[0] + 1 + 1.2 * k, tone(300, 600, .3, .05, 8))
+put(starts[1] + 1, tone(200, 300, 3, .04, .5))
+put(starts[2] + 1, tone(400, 380, .6, .06, 3))
+for k in range(3): put(starts[3] + 1.2 + 1.2 * k, tone(70, 40, .6, .12, 5))
+for k in range(4): put(starts[4] + 1 + .9 * k, tone(440, 440, .3, .05, 10))
+put(starts[5] + 1, tone(260, 390, 2.0, .06, .8))
+quack(starts[6] + 3.0); ding(L(6, 1) + .2)

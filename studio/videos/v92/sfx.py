@@ -1,0 +1,7 @@
+noise_sweep(starts[0] + .5, 3, 400, 1500, .08, "arc")
+blips(starts[1] + .4, 10, 1200)
+for k in range(3): noise_sweep(starts[2] + .6 + 1.2 * k, .8, 300, 900, .08, "arc")
+noise_sweep(starts[3] + .3, 5, 600, 2500, .1, "arc")
+ding(starts[4] + 1.2)
+pop(starts[5] + 1)
+quack(starts[6] + 3.0); ding(L(6, 1) + .2)

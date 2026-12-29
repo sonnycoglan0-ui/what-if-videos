@@ -1,0 +1,7 @@
+put(starts[0] + 1, tone(200, 300, 3, .04, .5))
+for k in range(3): boing(starts[1] + .5 + 2 * k)
+noise_sweep(starts[2] + .4, 4, 500, 1500, .07, "arc")
+put(starts[3] + 1, tone(300, 250, 2, .05, 1))
+put(starts[4] + 1, tone(400, 150, 3, .06, .8))
+boing(starts[5] + .5); put(starts[5] + 1.6, tone(400, 300, .15, .12, 10)); cheer(starts[5] + 1.8, 1.5)
+quack(starts[6] + 3.0); ding(L(6, 1) + .2)

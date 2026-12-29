@@ -1,0 +1,7 @@
+put(starts[0] + .8, tone(400, 300, 1.2, .05, 1.5))
+put(starts[1] + 1, tone(200, 300, 4, .05, .4))
+put(starts[2] + .5, tone(80, 60, 3, .08, .5)); put(starts[2] + 3.3, tone(300, 150, .8, .08, 2))
+put(starts[3] + 1, tone(520, 660, .5, .06, 3))
+put(starts[4] + 1.2, tone(180, 420, 1.2, .07, 1.2))
+put(starts[5] + 1, tone(260, 390, 2.0, .08, .8))
+quack(starts[6] + 3.5); ding(L(6, 1) + .2)

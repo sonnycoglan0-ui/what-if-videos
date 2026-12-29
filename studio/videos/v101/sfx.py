@@ -1,0 +1,7 @@
+for k in range(4): put(starts[0] + .8 + .4 * k, tone(2500, 2500, .02, .08, 80))
+for k in range(5): put(starts[1] + .6 + .5 * k, tone(3000, 2000, .05, .05, 40)); put(starts[1] + .8 + .5 * k, tone(3000, 2000, .05, .02, 40))
+for k in range(8): put(starts[2] + .5 + .25 * k, tone(4500, 3500, .03, .03, 60))
+pop(starts[3] + 2.8)
+for k in range(6): put(starts[4] + .6 + .3 * k, tone(2000, 2000, .015, .08, 100))
+blips(starts[5] + .8, 8, 2200)
+quack(starts[6] + 3.0); ding(L(6, 1) + .2)

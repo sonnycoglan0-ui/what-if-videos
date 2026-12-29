@@ -1,0 +1,5 @@
+put(starts[1] + .8, tone(300, 600, .6, .12, 2))
+put(starts[3] + .8, tone(1200, 1300, 1.5, .04, 1))
+put(starts[4] + 1, tone(200, 250, .6, .1, 3))
+noise_sweep(starts[5] + .3, 4, 300, 800, .12, "arc")
+quack(starts[6] + 3.0); ding(L(6, 1) + .2)

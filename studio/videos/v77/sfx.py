@@ -1,0 +1,7 @@
+pop(starts[0] + 2.4)
+blips(starts[1] + .8, 5, 900)
+noise_sweep(starts[2] + 1, 3, 200, 800, .12, "arc")
+put(starts[3] + 1.2, tone(392, 262, 1.2, .08, 2))
+thud(L(4, 1) + .2)
+ding(starts[5] + 1.0); boing(L(5, 1))
+quack(starts[6] + 3.0); ding(L(6, 1) + .2)

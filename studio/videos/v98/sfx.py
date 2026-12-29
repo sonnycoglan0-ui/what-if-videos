@@ -1,0 +1,7 @@
+noise_sweep(starts[0] + .5, 3, 300, 800, .06, "arc")
+blips(starts[1] + .5, 3, 1000); blips(L(1, 1), 3, 1400)
+noise_sweep(starts[2] + .5, 2.5, 400, 900, .08, "arc")
+noise_sweep(starts[3] + .3, 4, 800, 4000, .2, "arc"); thud(starts[3] + 2.5)
+noise_sweep(starts[4] + .5, 1, 300, 1500, .15, "rise"); pop(starts[4] + 1.6)
+ding(starts[5] + 1.5)
+quack(starts[6] + 3.0); ding(L(6, 1) + .2)

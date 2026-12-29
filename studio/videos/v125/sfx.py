@@ -1,0 +1,7 @@
+put(L(0, 1) - .2, tone(1200, 300, 1.2, .08, 2))
+blips(starts[1] + .8, 8, 2000)
+put(starts[2] + 1, tone(300, 450, 2, .05, 1))
+put(starts[3] + .5, tone(220, 440, 3, .04, .6))
+for k in range(16): put(starts[4] + .5 + .15 * k, tone(1600 + 200 * (k % 3), 1500, .03, .04, 40))
+cheer(starts[5] + 1.5, 1.8)
+quack(starts[6] + 3.0); cheer(L(6, 1), 2.5); ding(L(6, 1) + .2)

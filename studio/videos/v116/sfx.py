@@ -1,0 +1,7 @@
+cheer(starts[0] + 1.3, 1.5)
+ding(L(1, 1))
+noise_sweep(starts[2] + .4, 4, 1000, 3000, .1, "arc")
+put(starts[3] + 1, tone(200, 100, 2, .1, 1))
+for k in range(4): pop(starts[4] + .8 + .6 * k)
+put(L(5, 1), tone(800, 400, .4, .07, 4))
+quack(starts[6] + 3.0); ding(L(6, 1) + .2)

@@ -1,0 +1,13 @@
+.venv/
+engine/models/
+engine/wirt
+engine/wirt2
+videos/*/*.wav
+videos/*/*.mp4
+videos/*/*.m4a
+videos/*/*.log
+videos/*/sheet.jpg
+videos/*/.claim/
+videos/*/mix.py
+videos/*/v.txt
+posting/pending.json

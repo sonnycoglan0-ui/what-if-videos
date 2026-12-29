@@ -1,0 +1,7 @@
+for k in range(3): put(starts[0] + .8 + 1.1 * k, tone(70, 50, 1, .15, 2))
+blips(starts[1] + .8, 6, 1000)
+for k in range(6): put(starts[2] + .5 + .45 * k, tone(200, 160, .3, .12, 6))
+noise_sweep(starts[3] + .3, 4, 300, 1200, .15, "arc")
+pop(starts[4] + 1); put(L(4, 1), tone(150, 90, .6, .2, 4))
+for k in range(4): put(starts[5] + .6 + .7 * k, tone(60, 80, .5, .15, 3))
+quack(starts[6] + 3.0); ding(L(6, 1) + .2)

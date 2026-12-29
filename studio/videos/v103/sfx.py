@@ -1,0 +1,7 @@
+noise_sweep(starts[0] + .4, 3, 300, 800, .06, "arc"); thud(L(0, 1) - .3)
+for k in range(6): put(starts[1] + .8 + .12 * k, tone(1800, 1600, .03, .05, 50))
+noise_sweep(starts[2] + .5, 3, 200, 600, .1, "arc")
+pop(L(3, 1) + .3)
+for k in range(3): put(starts[4] + .8 + .6 * k, tone(110, 90, .4, .15, 6))
+put(L(5, 1), tone(500, 300, .6, .07, 3))
+quack(starts[6] + 3.0); ding(L(6, 1) + .2)
