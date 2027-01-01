@@ -2,7 +2,7 @@ import json, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 
 import json as _j, re as _re
-SAYMAP = {'Howay': 'How-A', 'howay': 'how-A', 'geet': 'gheet'}
+SAYMAP = {'Howay': 'How-A', 'howay': 'how-A', 'geet': 'gheet', 'Enceladus': 'En-sell-a-dus'}
 def say(s):
     for a, b in SAYMAP.items(): s = _re.sub(r'\b' + a + r'\b', b, s)
     return s
