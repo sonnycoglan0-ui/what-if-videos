@@ -38,7 +38,7 @@ check your own results, fix problems, then tell them in a few lines what's done.
 ### How words are said (pronunciation) — IMPORTANT
 Kokoro mispronounces some Geordie words, so `engine/voice_tpl.py` has a `SAYMAP` that rewrites words before speaking:
 - **"Howay" must be said "How-A"** (like the letter A), NOT "haway". → `'Howay': 'How-A'`
-- `'geet' → 'gheet'`
+- `'geet' → 'gheet'`, `'Enceladus' → 'En-sell-a-dus'`
 - Add any new fixes to `SAYMAP` (the *spoken* text changes; captions still show the real word).
 - Write numbers as words when the voice could misread them ("four hundred and thirty degrees", "about forty minutes").
 - Keep sentences short — one idea per line; each scene = 2 short lines.
@@ -68,7 +68,9 @@ posting/             queue.json (every post + time + status), add.py, ready.py, 
 
 ## 4. The "next video" chain
 
-- Videos are numbered. **Last made: v125 "What If You Shrank to the Size of an Atom". Next new video = v126.**
+- Videos are numbered. **Last made: v134 "What If You Lived on Enceladus". Next new video = v135.**
+- v134 already teases v135 — **"What If You Swallowed a Spider"** (also in `posting/next_topic.txt`; `engine/batch8.py` has a
+  teaser-only V[135] entry for the end card — define the real v135 in the next batch file, which overrides it).
 - Every script's last line teases the NEXT video's title: `"Next time: what if <next topic>? Stay curious, pet."`
   and the last scene's `end_cards(cr, t, st[1], "WHAT IF …", "…?")` shows the same title on screen.
   So when making a batch, decide all the titles first, then chain them: v76 teases v77, v77 teases v78, …
@@ -93,9 +95,10 @@ posting/             queue.json (every post + time + status), add.py, ready.py, 
   Sea Was Honey; Neutron Star; No Plastic; Chameleon Tongue; No Clouds; Ceres; T. rex Met a Chicken; Continents Joined;
   Shouted in Space; Cheese Disappeared; Regrow Body Parts; Earth Closer to Sun; Skyscraper Trees; Core Went Cold;
   See Ultraviolet; Rogue Planet; Amazon; Earth Tiny; No Tilt; Sun Twice as Big; Shrank to an Atom.
-- Unused ideas to pick from: Lived on Uranus; Fell Into the Sun; Lived on Enceladus; Sloths Ruled the World; Humans Had Gills
-  (careful: Breathe Underwater done); Gravity Was Sideways; You Swallowed a Spider (myth); Seagulls Were Huge;
-  Coffee Disappeared; Mountains Were Twice as Tall; Lived Inside a Glacier; Insects Vanished (careful: bees/mosquitoes done).
+  v126–v134 (engine/batch8.py): Lived on Uranus; Sloths Ruled the World; Coffee Disappeared; Mountains Twice as Tall;
+  No Bones; Fell Into the Sun; Seagulls Were Huge; Lived Inside a Glacier; Lived on Enceladus.
+- Unused ideas to pick from: You Swallowed a Spider (myth — next, already teased); Humans Had Gills
+  (careful: Breathe Underwater done); Gravity Was Sideways; Insects Vanished (careful: bees/mosquitoes done).
 
 ## 5. Making a video (step by step)
 
@@ -156,9 +159,9 @@ automatically to both TikTok (`what.if21539`) and YouTube. Metricool brand **blo
 - TikTok: **10:00, 18:00, 23:00** UK time
 - YouTube Shorts: **12:00, 16:00, 22:00** (paired with the TikTok slots 10↔12, 18↔16, 23↔22)
 - `posting/add.py` picks the next free slot automatically.
-- **Currently scheduled up to post #110 = 2 Feb 2027 10:00.** Next post #111 → 2 Feb 18:00.
+- **Currently scheduled up to post #119 = 5 Feb 2027 10:00.** Next post #120 → 5 Feb 18:00.
 - Status of every video is in VIDEOS.md / posting/queue.json ("posted" = live, "scheduled" = waiting in Metricool,
-  "queued" = not yet sent to Metricool). Post #1 (v22 Jupiter) went live 27 Dec 2026; #2–#110 are scheduled 28 Dec – 2 Feb.
+  "queued" = not yet sent to Metricool). Post #1 (v22 Jupiter) went live 27 Dec 2026; #2–#119 are scheduled 28 Dec – 5 Feb.
   v1–v15 were made before auto-posting existed and were never scheduled by us (the owner may have posted some by hand).
 - To check what's really live, list Metricool's scheduled/published posts (Metricool tool "get scheduled posts" / brand
   posts) and update queue.json statuses.
